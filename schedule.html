@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule | TECHNOVA 2026</title>
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 120px 0 60px;
+            text-align: center;
+            background: linear-gradient(to bottom, #0f0f16, var(--color-bg-body));
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background: rgba(255, 255, 255, 0.1);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -1px;
+        }
+
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+            box-sizing: border-box;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            right: -8px;
+            background-color: var(--color-bg-body);
+            border: 4px solid var(--color-primary);
+            top: 24px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .left {
+            left: 0;
+        }
+
+        .right {
+            left: 50%;
+        }
+
+        .left::before {
+            content: " ";
+            height: 0;
+            position: absolute;
+            top: 26px;
+            width: 0;
+            z-index: 1;
+            right: 30px;
+            border: medium solid var(--color-bg-card);
+            border-width: 10px 0 10px 10px;
+            border-color: transparent transparent transparent var(--color-bg-card);
+        }
+
+        .right::before {
+            content: " ";
+            height: 0;
+            position: absolute;
+            top: 26px;
+            width: 0;
+            z-index: 1;
+            left: 30px;
+            border: medium solid var(--color-bg-card);
+            border-width: 10px 10px 10px 0;
+            border-color: transparent var(--color-bg-card) transparent transparent;
+        }
+
+        .right::after {
+            left: -8px;
+        }
+
+        .timeline-content {
+            padding: 20px 30px;
+            background-color: var(--color-bg-card);
+            position: relative;
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition-normal);
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-primary);
+        }
+
+        .time-tag {
+            display: inline-block;
+            background: rgba(108, 99, 255, 0.1);
+            color: var(--color-primary);
+            padding: 4px 12px;
+            border-radius: var(--radius-full);
+            font-size: 0.8rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        /* Media queries - Responsive timeline */
+        @media screen and (max-width: 768px) {
+            .timeline::after {
+                left: 31px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+
+            .timeline-item::before {
+                left: 60px;
+                border: medium solid white;
+                border-width: 10px 10px 10px 0;
+                border-color: transparent var(--color-bg-card) transparent transparent;
+            }
+
+            .left::after,
+            .right::after {
+                left: 23px;
+            }
+
+            .right {
+                left: 0%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">TECHNOVA<span style="color:var(--color-primary)">.</span></a>
+            <div class="nav-toggle">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="schedule.html" class="nav-link active">Schedule</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="events.html" class="btn btn-primary"
+                        style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container fade-in">
+            <h1>Event Schedule</h1>
+            <p style="margin: 0 auto;">Two days of non-stop action. Plan your agenda.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 3rem;">Day 1 - Inauguration & Prelims</h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="time-tag">09:00 AM</span>
+                        <h3>Opening Ceremony</h3>
+                        <p>Inauguration by the Dean and Keynote speech by Guest of Honor.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="time-tag">11:00 AM</span>
+                        <h3>Hackathon Kickoff</h3>
+                        <p>Theme announcement and start of the 24-hour coding marathon.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="time-tag">02:00 PM</span>
+                        <h3>Robo-Race Qualifiers</h3>
+                        <p>Round 1 of the robotics obstacle course challenge.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="time-tag">04:00 PM</span>
+                        <h3>Tech Talk: AI Future</h3>
+                        <p>Interactive session on the future of Generative AI.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 style="text-align: center; margin: 5rem 0 3rem;">Day 2 - Finals & Awards</h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="time-tag">10:00 AM</span>
+                        <h3>Hackathon Judging</h3>
+                        <p>Presentation of prototypes to the panel of judges.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="time-tag">01:00 PM</span>
+                        <h3>Robo-Wars Final</h3>
+                        <p>The ultimate showdown between the top 4 bots.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="time-tag">04:00 PM</span>
+                        <h3>Valedictory</h3>
+                        <p>Prize distribution and closing remarks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">TECHNOVA<span style="color:var(--color-primary)">.</span></a>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;">Empowering the next generation of tech leaders
+                        through innovation and competition.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events Rules</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Technova. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

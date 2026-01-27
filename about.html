@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | TECHNOVA 2026</title>
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 120px 0 60px;
+            text-align: center;
+            background: linear-gradient(to bottom, #0f0f16, var(--color-bg-body));
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 4rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .about-img {
+            width: 100%;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: var(--shadow-card);
+            background: rgba(255, 255, 255, 0.05);
+            /* Placeholder */
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .stat-row {
+            display: flex;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .stat-item h3 {
+            font-size: 2rem;
+            color: var(--color-primary);
+            margin-bottom: 0;
+        }
+
+        .stat-item p {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .team-card {
+            background: var(--color-bg-card);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            text-align: center;
+            transition: var(--transition-normal);
+        }
+
+        .team-card:hover {
+            transform: translateY(-5px);
+            background: #1a1a2b;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: #333;
+            margin: 0 auto 1rem;
+            border: 2px solid var(--color-primary);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">TECHNOVA<span style="color:var(--color-primary)">.</span></a>
+            <div class="nav-toggle">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="schedule.html" class="nav-link">Schedule</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="events.html" class="btn btn-primary"
+                        style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container fade-in">
+            <h1>About The Event</h1>
+            <p style="margin: 0 auto;">Building the future, line by line, circuit by circuit.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="content">
+                    <h2 class="text-gradient">Our Vision</h2>
+                    <p>Technova was born from a simple idea: to create a platform where innovation knows no bounds. We
+                        believe in the power of technology to solve real-world problems and the potential of young minds
+                        to drive that change.</p>
+                    <p>Now in its 10th edition, Technova brings together the brightest student developers, designers,
+                        and engineers from across the nation to compete, collaborate, and create.</p>
+
+                    <div class="stat-row">
+                        <div class="stat-item">
+                            <h3>10+</h3>
+                            <p>Years</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>5k+</h3>
+                            <p>Alumni</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>$50k</h3>
+                            <p>Awarded</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-img">
+                    <span style="color: var(--color-text-muted); font-size: 5rem;">🏛️</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 style="text-align: center;">Organizing Team</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="avatar"></div>
+                    <h4>Gaius K Thomas</h4>
+                    <p>Lead Organizer</p>
+                </div>
+                <div class="team-card">
+                    <div class="avatar"></div>
+                    <h4>Joel Siby</h4>
+                    <p>Tech Lead</p>
+                </div>
+                <div class="team-card">
+                    <div class="avatar"></div>
+                    <h4>Naveen Mohan</h4>
+                    <p>Creatives</p>
+                </div>
+                <div class="team-card">
+                    <div class="avatar"></div>
+                    <h4>Vimal</h4>
+                    <p>Logistics</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">TECHNOVA<span style="color:var(--color-primary)">.</span></a>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;">Empowering the next generation of tech leaders
+                        through innovation and competition.</p>
+                </div>
+                <!-- ... Duplicate footer content for consistency (in a real app, we'd use templates) ... -->
+                <!-- Keeping it brief for the file output limits -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events Rules</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Technova. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

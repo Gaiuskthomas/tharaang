@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | TECHNOVA 2026</title>
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 120px 0 60px;
+            text-align: center;
+            background: linear-gradient(to bottom, #0f0f16, var(--color-bg-body));
+        }
+
+        .filters {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.5rem 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-full);
+            cursor: pointer;
+            background: transparent;
+            color: var(--color-text-muted);
+            transition: var(--transition-fast);
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--color-primary);
+            color: white;
+            border-color: var(--color-primary);
+        }
+
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .event-card {
+            background: var(--color-bg-card);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition-normal);
+        }
+
+        .event-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-glow);
+            border-color: var(--color-primary);
+        }
+
+        .event-img {
+            height: 200px;
+            background: #2a2a3b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+
+        .event-body {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .event-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            margin-bottom: 1rem;
+        }
+
+        .event-footer {
+            margin-top: auto;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .prize {
+            color: var(--color-secondary);
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">TECHNOVA<span style="color:var(--color-primary)">.</span></a>
+            <div class="nav-toggle">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="events.html" class="nav-link active">Events</a></li>
+                <li><a href="schedule.html" class="nav-link">Schedule</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="events.html" class="btn btn-primary"
+                        style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container fade-in">
+            <h1>Competition Arena</h1>
+            <p style="margin: 0 auto;">Choose your battlefield. Prove your skills.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Coding</button>
+                <button class="filter-btn">Robotics</button>
+                <button class="filter-btn">Design</button>
+                <button class="filter-btn">Gaming</button>
+            </div>
+
+            <div class="events-grid">
+                <!-- Card 1 -->
+                <div class="event-card">
+                    <div class="event-img">💻</div>
+                    <div class="event-body">
+                        <div class="event-meta">
+                            <span>Team Size: 1-3</span>
+                            <span>Duration: 24h</span>
+                        </div>
+                        <h3>Algorithm Hackathon</h3>
+                        <p>Solve complex algorithmic problems in a timed environment. Languages: C++, Java, Python.</p>
+                        <div class="event-footer">
+                            <span class="prize">Prize: $2000</span>
+                            <a href="#" class="btn btn-outline"
+                                style="padding: 0.5rem 1rem; font-size: 0.8rem;">Rules</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="event-card">
+                    <div class="event-img">🤖</div>
+                    <div class="event-body">
+                        <div class="event-meta">
+                            <span>Team Size: 2-5</span>
+                            <span>Duration: Race</span>
+                        </div>
+                        <h3>Robo-Race</h3>
+                        <p>Build an autonomous bot to navigate a maze in the shortest time possible.</p>
+                        <div class="event-footer">
+                            <span class="prize">Prize: $1500</span>
+                            <a href="#" class="btn btn-outline"
+                                style="padding: 0.5rem 1rem; font-size: 0.8rem;">Rules</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="event-card">
+                    <div class="event-img">🎨</div>
+                    <div class="event-body">
+                        <div class="event-meta">
+                            <span>Team Size: Individual</span>
+                            <span>Duration: 4h</span>
+                        </div>
+                        <h3>UX/UI Breakdown</h3>
+                        <p>Redesign a popular app interface to improve user experience and accessibility.</p>
+                        <div class="event-footer">
+                            <span class="prize">Prize: $1000</span>
+                            <a href="#" class="btn btn-outline"
+                                style="padding: 0.5rem 1rem; font-size: 0.8rem;">Rules</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="event-card">
+                    <div class="event-img">🛠️</div>
+                    <div class="event-body">
+                        <div class="event-meta">
+                            <span>Team Size: 2-4</span>
+                            <span>Duration: 6h</span>
+                        </div>
+                        <h3>Circuit Debug</h3>
+                        <p>Identify faults in complex electronic circuits and fix them on the spot.</p>
+                        <div class="event-footer">
+                            <span class="prize">Prize: $800</span>
+                            <a href="#" class="btn btn-outline"
+                                style="padding: 0.5rem 1rem; font-size: 0.8rem;">Rules</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">TECHNOVA<span style="color:var(--color-primary)">.</span></a>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;">Empowering the next generation of tech leaders
+                        through innovation and competition.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events Rules</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Technova. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

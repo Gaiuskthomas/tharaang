@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHNOVA 2026 | National Technical Symposium</title>
+    <meta name="description" content="Join the biggest technical competition of the year. Coding details, robotics, gaming, and more.">
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Inline styles for Home specific layout (can be moved to style.css later) -->
+    <style>
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #1b1b3a 0%, var(--color-bg-body) 70%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%236c63ff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.3;
+            animation: rotateBackground 100s linear infinite;
+        }
+
+        @keyframes rotateBackground {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+        }
+
+        .tagline {
+            color: var(--color-secondary);
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .timer-container {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+
+        .time-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            min-width: 100px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+        }
+
+        .time-val {
+            font-size: 2.5rem;
+            font-weight: 700;
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            display: block;
+        }
+
+        .time-label {
+            font-size: 0.9rem;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+        }
+
+        .highlights {
+            background: var(--color-bg-card);
+        }
+
+        .highlight-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .highlight-card {
+            background: rgba(255, 255, 255, 0.02);
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition-normal);
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-primary);
+        }
+
+        .icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--color-secondary);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">TECHNOVA<span style="color:var(--color-primary)">.</span></a>
+            <div class="nav-toggle">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="schedule.html" class="nav-link">Schedule</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="events.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content fade-in">
+            <span class="tagline">Innovate • Compete • Conquer</span>
+            <h1 class="text-gradient">Where Future Tech <br>Meets Brilliance</h1>
+            <p>Join the ultimate collegiate technical showdown. 15+ Events, $10k+ Prizes, 500+ Participants.</p>
+            
+            <div class="timer-container" id="countdown">
+                <!-- Javascript will populate this -->
+                <div class="time-box"><span class="time-val">00</span><span class="time-label">Days</span></div>
+                <div class="time-box"><span class="time-val">00</span><span class="time-label">Hours</span></div>
+                <div class="time-box"><span class="time-val">00</span><span class="time-label">Mins</span></div>
+                <div class="time-box"><span class="time-val">00</span><span class="time-label">Secs</span></div>
+            </div>
+
+            <div class="cta-group">
+                <a href="events.html" class="btn btn-primary">Explore Events</a>
+                <a href="about.html" class="btn btn-outline" style="margin-left: 1rem;">Learn More</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Highlights Section -->
+    <section class="section highlights">
+        <div class="container">
+            <div class="section-header" style="text-align: center;">
+                <h2>Event Highlights</h2>
+                <p>Experience the thrill of competition and learning.</p>
+            </div>
+            
+            <div class="highlight-grid">
+                <div class="highlight-card">
+                    <div class="icon">💻</div>
+                    <h3>Coding Challenges</h3>
+                    <p>Put your algorithmic skills to the test with our intense competitive programming rounds.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="icon">🤖</div>
+                    <h3>Robotics Wars</h3>
+                    <p>Build, battle, and dominate in the arena with your custom-designed bots.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="icon">🚀</div>
+                    <h3>Hackathon</h3>
+                    <p>24 hours of non-stop innovation. Solve real-world problems with code.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">TECHNOVA<span style="color:var(--color-primary)">.</span></a>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;">Empowering the next generation of tech leaders through innovation and competition.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events Rules</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>techsymposium@college.edu</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>123 University Ave, Tech City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Technova. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/countdown.js"></script>
+</body>
+</html>

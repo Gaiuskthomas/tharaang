@@ -1,0 +1,46 @@
+/* Design Tokens & Variables */
+:root {
+    /* Color Palette - Dark Tech Theme */
+    --color-primary: #6C63FF; /* Vivid Purple */
+    --color-primary-dark: #5a52d5;
+    --color-secondary: #00D2FF; /* Cyan Neon */
+    --color-accent: #FF0055; /* Hot Pink for alerts/CTAs */
+    
+    --color-bg-body: #0a0a0f; /* Very Dark Blue/Black */
+    --color-bg-card: #161622; /* Slightly lighter for cards */
+    --color-bg-glass: rgba(22, 22, 34, 0.8);
+    
+    --color-text-main: #FFFFFF;
+    --color-text-muted: #A0A0B0;
+    --color-text-highlight: #E0E0FF;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, var(--color-bg-body) 0%, #1a1a2e 100%);
+    --gradient-text: linear-gradient(90deg, var(--color-secondary), var(--color-primary));
+    --gradient-btn: linear-gradient(135deg, var(--color-primary), #8E2DE2);
+
+    /* Typography */
+    --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-heading: 'Outfit', sans-serif; /* More geometric for headings */
+
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 8rem;
+
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 12px;
+    --radius-lg: 24px;
+    --radius-full: 9999px;
+
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Shadows */
+    --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+    --shadow-glow: 0 0 20px rgba(108, 99, 255, 0.3);
+}
